@@ -1,4 +1,4 @@
-# ♟️🎉 Chess — Emoji Edition README 🎉♟️
+# ♟️🎉 Chess  🎉♟️
 
 > **A small Node.js + Socket.IO chess app** — built for learning, playing, and having fun! 😄🔥
 
